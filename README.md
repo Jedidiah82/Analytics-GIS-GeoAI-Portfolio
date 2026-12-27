@@ -63,6 +63,18 @@ Public health is my deepest domain, alongside emergency management, government a
 
 Ebola response in Nigeria (2014) → African Union deployment in Liberia (2014–2015) → remote-sensing and GIS research (2016–2018) → environmental GIS (2019–2020) → national COVID-19 response (2020) → enterprise public-health GIS with AFENET (2021–January 2025) → independent geospatial and emergency-management portfolio work (2025–present).
 
+At the **African Field Epidemiology Network (AFENET)**, I led data management and analytics for public health programs and managed enterprise GIS and IT infrastructure. I worked closely with AFENET leadership, program staff and epidemiological surveillance teams. Depending on the project, I collaborated with Liberia’s Ministry of Health, the National Public Health Institute of Liberia (NPHIL), the World Health Organization (WHO), the U.S. Centers for Disease Control and Prevention (CDC) and other partners on surveillance, research and field operations.
+
+### Data analysis for the national COVID-19 response
+
+When reported cases rose, I checked for delayed reports, duplicate records and missing dates before interpreting the trend. I led this daily review across 15 counties and analyzed the cleaned data for response briefings.
+
+1. **Reconcile records** — I brought together laboratory results, case investigations and surveillance reports. I worked with reporting teams to resolve duplicates, missing dates and conflicting location codes.
+2. **Prepare and analyze** — I standardized dates and geographic identifiers, prepared datasets for epidemiologists and calculated the share of cases in each status. I compared trends across communities and reporting dates.
+3. **Brief response teams** — I translated the findings into daily summaries and maps to guide field investigations. I checked dashboard totals against source records and flagged unresolved discrepancies.
+
+[Explore the Montserrado COVID-19 case study](https://godwineakpan.com/montserrado) · [Explore survey and response maps](https://godwineakpan.com/#field-maps)
+
 See the [professional experience section](https://godwineakpan.com/#impact) for roles, dates and contributions.
 
 ## Flagship Project
@@ -203,4 +215,3 @@ My current work connects data analytics, data engineering, enterprise GIS, GeoAI
 *"Building secure, explainable, and intelligent geospatial systems for better decisions."*
 
 © 2026 Godwin Etim Akpan. All rights reserved.
-
